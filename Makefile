@@ -1,4 +1,4 @@
-.PHONY: help build up down logs spark-shell sql clean
+.PHONY: help build up down logs spark-shell sql clean run-lab
 
 COMPOSE := docker compose -f docker-compose.yml
 SPARK_IMAGE := iceberg-lab-spark:latest
@@ -68,3 +68,6 @@ helm-uninstall:
 
 clean:
 	$(COMPOSE) down -v
+
+run-lab:
+	./scripts/run-lab.sh
