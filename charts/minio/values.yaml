@@ -1,0 +1,33 @@
+replicaCount: 1
+
+image:
+  repository: minio/minio
+  tag: RELEASE.2024-12-18T13-15-44Z
+  pullPolicy: IfNotPresent
+
+mcImage:
+  repository: minio/mc
+  tag: RELEASE.2024-12-18T13-15-44Z
+
+auth:
+  rootUser: minioadmin
+  rootPassword: minioadmin
+
+service:
+  type: ClusterIP
+  apiPort: 9000
+  consolePort: 9001
+
+persistence:
+  enabled: true
+  size: 10Gi
+
+bucket: warehouse
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 1
+    memory: 1Gi

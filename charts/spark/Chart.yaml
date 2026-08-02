@@ -1,0 +1,6 @@
+apiVersion: v2
+name: spark
+description: Spark with Iceberg REST catalog for iceberg-lab POC
+type: application
+version: 0.1.0
+appVersion: "3.5.3"

@@ -1,0 +1,6 @@
+apiVersion: v2
+name: iceberg-rest
+description: Iceberg REST catalog for iceberg-lab (Iceberg REST protocol)
+type: application
+version: 0.1.0
+appVersion: "1.6.0"

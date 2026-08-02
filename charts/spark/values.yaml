@@ -1,0 +1,32 @@
+replicaCount: 1
+
+image:
+  repository: iceberg-lab-spark
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  uiPort: 4040
+  masterPort: 8080
+
+catalog:
+  name: local
+  type: rest
+  uri: http://iceberg-rest:8181
+  warehouse: s3://warehouse/
+
+s3:
+  endpoint: http://minio:9000
+  pathStyleAccess: true
+  accessKeyId: minioadmin
+  secretAccessKey: minioadmin
+  region: us-east-1
+
+resources:
+  requests:
+    cpu: 500m
+    memory: 1Gi
+  limits:
+    cpu: 2
+    memory: 4Gi

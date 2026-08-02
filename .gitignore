@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark / Hadoop
+spark-events/
+derby.log
+metastore_db/
+
+# MinIO / local data
+data/
+minio-data/
+
+# Build artifacts
+docker/spark/jars/*.jar
+!docker/spark/jars/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Helm
+charts/**/charts/
+*.tgz
